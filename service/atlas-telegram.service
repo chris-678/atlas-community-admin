@@ -1,0 +1,24 @@
+[Unit]
+Description=Atlas — Skillzversity Telegram community admin
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/platform/workspace/community-admin/bot
+ExecStart=/usr/bin/python3 /home/platform/workspace/community-admin/bot/telegram_admin.py
+Restart=always
+RestartSec=10
+# Egress proxy + CA bundle (required for the credential-surrogate swap)
+EnvironmentFile=/etc/environment
+Environment=AUTO_DELETE_SPAM=0
+Environment=MARKETING_AUTO_POST=0
+Environment=PYTHONUNBUFFERED=1
+# Chris (escalation target + marketing-command admin)
+Environment=TELEGRAM_ADMIN_USER_IDS=6826112547
+Environment=TELEGRAM_ADMIN_CHAT_ID=6826112547
+StandardOutput=append:/home/platform/workspace/community-admin/logs/atlas-telegram.log
+StandardError=append:/home/platform/workspace/community-admin/logs/atlas-telegram.log
+
+[Install]
+WantedBy=multi-user.target

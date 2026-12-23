@@ -1,0 +1,7 @@
+[Unit]
+Description=Atlas watchdog (heartbeat + unit check)
+After=atlas-telegram.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /home/platform/workspace/community-admin/service/atlas-watchdog.sh

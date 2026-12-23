@@ -1,0 +1,1048 @@
+{
+  "absent_topics": [
+    {
+      "internal_note": "No machine-learning course is in the current public catalogue. Closest grounded steps: Data Analysis with Microsoft Excel and the SQL path; AI is woven into courses as practical workflows (e.g. AI-generated Excel macros), not as an ML course. (internal maintainer note — never quote to members)",
+      "member_text": "Closest real steps we offer: Data Analysis with Microsoft Excel and the SQL path — AI is woven into our courses as practical workflows (for example AI-generated Excel macros), but we don't teach machine learning as its own course yet.",
+      "topic": "machine learning"
+    },
+    {
+      "internal_note": "No web-development course is in the current public catalogue fetched 2026-12-16. (internal maintainer note — never quote to members)",
+      "member_text": "Our catalogue is focused on data, BI and digital skills right now.",
+      "topic": "web development"
+    },
+    {
+      "internal_note": "No cybersecurity course is in the current public catalogue fetched 2026-12-16. (internal maintainer note — never quote to members)",
+      "member_text": "Our catalogue is focused on data, BI and digital skills right now.",
+      "topic": "cybersecurity"
+    }
+  ],
+  "brand": {
+    "courses_url": "https://skillzversity.com/courses/",
+    "name": "Skillzversity",
+    "positioning": "Practical, project-based courses in AI, Data Analytics and digital skills — taught by real instructors who show you how to put AI to work. We sell careers, not courses: everything exists to move you from where you are to the career you're aiming for. Never lead with 'learn from AI tutors' — instructors lead every lesson; the AI assistant between lessons is a support feature, not the teacher.",
+    "shop_url": "https://skillzversity.com/shop/",
+    "site": "https://skillzversity.com",
+    "stats_as_published": "14 published courses, 535 lessons (live catalogue export 2026-12-19T00:24:28Z). Instructors: Awesome Emmanuel (13), Pawrat Technologies (1).",
+    "support_email": "support@skillzversity.com",
+    "tagline": "Learn the skills the future pays for."
+  },
+  "bundles": [
+    {
+      "title": "Data Analysis Mastery Course 3 in 1",
+      "price_usd": 49.99,
+      "list_price_usd": 49.99,
+      "url": "https://skillzversity.com/product/data-analysis-mastery-course-3-in-1/",
+      "courses": [
+        "Data Analysis with Microsoft Excel",
+        "Business Intelligence with Power BI",
+        "Database Management with MySQL"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Data Analysis Mastery Course - Complete Course",
+      "price_usd": 100,
+      "list_price_usd": 100,
+      "url": "https://skillzversity.com/product/data-analysis-mastery-course-complete-course/",
+      "courses": [
+        "Data Analysis with Microsoft Excel",
+        "End-to-End Data Analysis Projects with Microsoft Excel",
+        "Business Intelligence with Power BI",
+        "Power BI DAX & Projects - Power BI Internship",
+        "Database Management Internship with SQL",
+        "Business Intelligence with Tableau Desktop",
+        "Data Analysis with Python Programming",
+        "Database Management with MySQL"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Data Analysis Internship with Microsoft Excel, Power BI & SQL - End to End Projects",
+      "price_usd": 50,
+      "list_price_usd": 50,
+      "url": "https://skillzversity.com/product/data-analysis-internship-with-microsoft-excel-power-bi-sql-end-to-end-projects/",
+      "courses": [
+        "End-to-End Data Analysis Projects with Microsoft Excel",
+        "Power BI DAX & Projects - Power BI Internship",
+        "Database Management Internship with SQL"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Database Management with MySQL - Internship Inclusive",
+      "price_usd": 25,
+      "list_price_usd": 25,
+      "url": "https://skillzversity.com/product/database-management-with-mysql-internship-inclusive/",
+      "courses": [
+        "Database Management with MySQL",
+        "Database Management Internship with SQL"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Business Intelligence with Power BI - DAX & Internship",
+      "price_usd": 30,
+      "list_price_usd": 30,
+      "url": "https://skillzversity.com/product/business-intelligence-with-power-bi-dax-internship/",
+      "courses": [
+        "Business Intelligence with Power BI",
+        "Power BI DAX & Projects - Power BI Internship"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Data Analysis with Microsoft Excel - Internship Inclusive",
+      "price_usd": 100,
+      "list_price_usd": 100,
+      "url": "https://skillzversity.com/product/data-analysis-with-microsoft-excel-internship-inclusive/",
+      "courses": [
+        "Data Analysis with Microsoft Excel",
+        "End-to-End Data Analysis Projects with Microsoft Excel"
+      ],
+      "blurb": ""
+    },
+    {
+      "title": "Ultimate Graphic design Training: From Zero to Hero",
+      "price_usd": 10,
+      "list_price_usd": 100,
+      "url": "https://skillzversity.com/product/ultimate-graphic-design-training-from-zero-to-hero/",
+      "courses": [],
+      "blurb": ""
+    },
+    {
+      "title": "The Digital Marketing Bundle",
+      "price_usd": 10,
+      "list_price_usd": 50,
+      "url": "https://skillzversity.com/product/the-digital-marketing-bundle/",
+      "courses": [],
+      "blurb": "Enroll now and start your journey to digital marketing mastery!"
+    }
+  ],
+  "courses": [
+    {
+      "blurb": "Master Excel data analysis in 78 project-based lessons: formulas, cleaning, PivotTables, dashboards and internship-style practice for job-ready skills.",
+      "careers": [
+        "Data Analyst (first data skill)",
+        "Office professional working faster in spreadsheets",
+        "Aspiring analyst building toward Power BI, SQL and Python"
+      ],
+      "category": "Data Analytics",
+      "description": "Takes you from spreadsheet basics to confident, job-ready analysis: bring messy data in, clean and structure it, analyze it with formulas and PivotTables, then present it in dashboards people can use to make decisions.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 78,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Module 1: Introduction to Data Analysis & Excel Fundamentals",
+        "Module 2: Essential Excel Functions for Analysis",
+        "Module 3: Data Cleaning & Preparation (ETL in Excel)",
+        "Module 4: Exploratory Data Analysis (EDA)",
+        "Module 5: Advanced Excel Tools for Data Analysis",
+        "Module 6: Data Visualization & Dashboards",
+        "Module 7: Excel Automation with Macros & AI",
+        "Module 8: Real-World Business Applications",
+        "Module 9: Capstone Project and Certification"
+      ],
+      "outcomes": [
+        "Excel fundamentals for analysis: data types, structured datasets, formatting, conditional formatting and protection",
+        "Core functions: IF, SUMIF, COUNTIF and multi-condition versions, text and date functions, error handling, lookups with VLOOKUP, XLOOKUP and INDEX/MATCH",
+        "Data cleaning: duplicates and blanks, Text to Columns, data validation, searchable dropdowns, missing records",
+        "Power Query ETL: cleaning, transforming, unpivoting, appending and merging files, grouping, and the M language",
+        "Exploratory analysis: sorting, filtering, slicers, advanced filters and PivotTables",
+        "What-if analysis: Scenario Manager, Goal Seek, Solver and Data Tables, plus data modeling",
+        "Visualization: charts, cards, slicers and interactive dashboards with an executive summary view",
+        "Automation: recorded macros, and generating Excel macros with AI"
+      ],
+      "prerequisites": "No prior experience needed — builds up module by module. Computer or phone with internet.",
+      "price_usd": 13.99,
+      "projects": "Real-world sales performance analysis (descriptive, diagnostic, predictive and prescriptive views) and a capstone project you can show in a portfolio or discuss in interviews.",
+      "skills": [
+        "excel",
+        "spreadsheet",
+        "pivot",
+        "pivottable",
+        "power query",
+        "dashboard",
+        "data cleaning",
+        "formulas",
+        "vlookup",
+        "xlookup",
+        "macros",
+        "data analysis"
+      ],
+      "title": "Data Analysis with Microsoft Excel",
+      "url": "https://skillzversity.com/courses/data-analysis-with-microsoft-excel/"
+    },
+    {
+      "blurb": "Learn MySQL database management in 46 lessons: design tables, write SQL queries, use views and stored procedures, and optimize real databases.",
+      "careers": [
+        "Data Analyst (SQL for interviews and daily work)",
+        "Developer wanting solid database fundamentals",
+        "Database / reporting roles"
+      ],
+      "category": "SQL & Databases",
+      "description": "Builds SQL and database skills from the ground up in 46 lessons using MySQL Workbench throughout: query, join, update and structure real databases — the core database work behind analyst, developer and data roles.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 46,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Database Management with MySQL (46 lessons: setup & querying, joins, data changes, database design, subqueries/views/stored procedures/triggers, functions)"
+      ],
+      "outcomes": [
+        "MySQL setup: downloading and installing MySQL and navigating the Workbench",
+        "Querying with confidence: SELECT, WHERE, ORDER BY, LIMIT, AND/OR/NOT, IN, BETWEEN, LIKE, REGEXP and NULL handling",
+        "Joins in depth: inner, outer, self and cross joins, joining across databases and multiple tables, and the USING clause",
+        "Changing data safely: inserting single and multiple rows, copying tables, and updating records",
+        "Database design: creating databases and tables, and importing Excel files into MySQL",
+        "Advanced SQL: subqueries (including across tables), views, stored procedures, triggers and functions",
+        "String, number, date and aggregate functions for everyday reporting questions"
+      ],
+      "prerequisites": "Beginners can follow from lesson one (starts from installation and the SELECT statement). Computer or phone with internet.",
+      "price_usd": 13.99,
+      "projects": "Every concept is practiced in Workbench against real tables; you export query outputs as you go and finish having designed, populated and queried your own databases with views and stored procedures in place.",
+      "skills": [
+        "sql",
+        "mysql",
+        "database",
+        "queries",
+        "joins",
+        "workbench",
+        "stored procedures",
+        "views"
+      ],
+      "title": "Database Management with MySQL",
+      "url": "https://skillzversity.com/courses/database-management-with-mysql/"
+    },
+    {
+      "blurb": "Learn Power BI for business intelligence in 21 lessons: connect data, model with Power Query and DAX, build dashboards and present clear insights.",
+      "careers": [
+        "Data Analyst",
+        "BI Analyst / reporting staff",
+        "Excel users moving into business intelligence"
+      ],
+      "category": "Business Intelligence",
+      "description": "Teaches you to turn raw business data into clear, interactive reports in 21 practical lessons — building real business reports from the first lessons, then layering in DAX calculations and data modeling.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 21,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Business Intelligence with Power BI (21 lessons: Desktop setup, charts/cards/slicers, business reports with DAX, data modeling, data cleaning, publishing)"
+      ],
+      "outcomes": [
+        "Power BI Desktop setup and workflow: installing, importing files, formatting reports and charts",
+        "Core visuals: charts, cards and slicers that let stakeholders explore results themselves",
+        "Measures and units: building the calculated values behind every report",
+        "DAX for business reporting: writing measures that power real dashboards",
+        "Data modeling with DAX: structuring tables and relationships so reports stay fast and correct",
+        "Data cleaning inside Power BI, practiced on a full business report",
+        "Publishing: creating a corporate Power BI account, publishing reports, advanced charts, securing access with Microsoft Authenticator"
+      ],
+      "prerequisites": "Basic spreadsheet familiarity helps, but every Power BI concept is introduced step by step. Site requirements: no prior experience needed.",
+      "price_usd": 13.99,
+      "projects": "Complete business reports end to end — including the International Distilleries Limited business report and the Rocry business report — portfolio-ready pieces mirroring BI analyst work.",
+      "skills": [
+        "power bi",
+        "powerbi",
+        "bi",
+        "business intelligence",
+        "dax",
+        "dashboard",
+        "reports"
+      ],
+      "title": "Business Intelligence with Power BI",
+      "url": "https://skillzversity.com/courses/business-intelligence-with-power-bi/"
+    },
+    {
+      "blurb": "Go beyond Power BI basics with DAX, data modeling and internship-style projects across 53 lessons to build portfolio-ready BI dashboards.",
+      "careers": [
+        "BI Analyst",
+        "Data Analyst (advanced Power BI)",
+        "Analytics professional delivering BI solutions"
+      ],
+      "category": "Business Intelligence",
+      "description": "Crafted for those ready to advance their data skills and deliver professional-level analytics: DAX for complex calculations plus complete end-to-end Power BI projects — from data connection and modeling to visualization and reporting.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 53,
+      "level": "All levels",
+      "list_price_usd": 100,
+      "modules": [
+        "Introduction to Power BI DAX",
+        "Power BI DAX - Date Functions",
+        "Power BI DAX - Aggregate Functions",
+        "Power BI DAX - Logical Functions",
+        "Data Cleaning with Power BI",
+        "Data Cleaning with Power BI - Power Query",
+        "Power BI DAX - Calculate Function",
+        "Power BI DAX - Time Intelligence Functions",
+        "Data Modeling with Power BI",
+        "Power BI Internship (25 project lessons)"
+      ],
+      "outcomes": [
+        "Gain proficiency in DAX fundamentals: syntax, functions, and applications within Power BI",
+        "Develop advanced calculations and custom measures: calculated columns, measures and tables",
+        "Build robust data models: relationships, hierarchies and aggregations",
+        "Apply DAX for time intelligence: year-to-date, month-over-month, running totals",
+        "Design interactive reports and dashboards with visual storytelling",
+        "Implement filters, slicers and drill-throughs for interactivity",
+        "Execute complete end-to-end Power BI projects in real-world scenarios",
+        "Share and publish Power BI reports with security and collaboration in Power BI Service"
+      ],
+      "prerequisites": "Positioned for learners ready to go beyond Power BI basics; site requirements state no prior experience needed and foundations are covered. Most learners take Business Intelligence with Power BI first.",
+      "price_usd": 20.0,
+      "projects": "25 internship project lessons (e.g. Krest Recruitment, The London Metal Exchange, AK Technology, sales transaction analysis, e-commerce store, executive reporting, financials, African Population by Sub Region, freelance gig projects).",
+      "skills": [
+        "power bi",
+        "dax",
+        "powerbi",
+        "data modeling",
+        "time intelligence",
+        "internship",
+        "bi projects"
+      ],
+      "title": "Power BI DAX & Projects – Power BI Internship",
+      "url": "https://skillzversity.com/courses/power-bi-dax-projects-power-bi-internship/"
+    },
+    {
+      "blurb": "Build interactive Tableau dashboards in 27 lessons: connect data, create calculations, design visuals and tell clear business intelligence stories.",
+      "careers": [
+        "Data Analyst",
+        "BI professional (second visualization tool alongside Excel or Power BI)",
+        "Roles presenting data to decision-makers"
+      ],
+      "category": "Business Intelligence",
+      "description": "Shows you how to explore data visually and build dashboards that communicate clearly, in 27 hands-on lessons — from installing Tableau to calculated fields and multi-view dashboards on business datasets.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 27,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Business Intelligence with Tableau Desktop (27 lessons: foundations, charts, calculations, three dashboard builds)"
+      ],
+      "outcomes": [
+        "Tableau Desktop foundations: installation (including Tableau Public), data types and the interface",
+        "Formatting measures so numbers read clearly and consistently",
+        "Filters and mark cards: controlling what each view shows and how it looks",
+        "Tableau charts across three lessons: choosing and building the right chart for each question",
+        "Calculated fields: IF statements, COUNT, COUNTD and COUNTIF, SUMIF and SUMIFS",
+        "Date calculations by year, month and quarter, plus date and string functions including string splits",
+        "Dashboard design: combining views with filters and formatting into one coherent story"
+      ],
+      "prerequisites": "No prior Tableau experience required — starts from installation.",
+      "price_usd": 14.99,
+      "projects": "Three full dashboards: a Tableau dashboard project, the AK dashboard, and a Global Sales dashboard — a small portfolio demonstrating charting, calculations and dashboard layout.",
+      "skills": [
+        "tableau",
+        "dashboard",
+        "visualization",
+        "bi",
+        "charts"
+      ],
+      "title": "Business Intelligence with Tableau Desktop",
+      "url": "https://skillzversity.com/courses/business-intelligence-with-tableau-desktop/"
+    },
+    {
+      "blurb": "Build end-to-end Excel data analysis projects in 30 lessons: clean data, analyze trends, create dashboards and present business-ready insights.",
+      "careers": [
+        "Data Analyst (portfolio + interview proof)",
+        "Student / fresh graduate building experience",
+        "Early-career professional"
+      ],
+      "category": "Data Analytics",
+      "description": "Hands-on internship-style program for aspiring data analysts: work the end-to-end process — data collection and cleaning to visualization and reporting — through guided projects and simulations solving practical business problems in Excel.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 30,
+      "level": "All levels",
+      "list_price_usd": 80,
+      "modules": [
+        "End-to-End Data Analysis Projects with Microsoft Excel (30 lessons: ~25 guided projects + portfolio/CV/LinkedIn lessons)"
+      ],
+      "outcomes": [
+        "Data Cleaning & Preparation: remove duplicates, fix formatting, handle missing data",
+        "Exploratory Data Analysis (EDA): Excel functions, filters, sorting, PivotTables",
+        "Advanced Excel Functions: VLOOKUP, INDEX-MATCH, IF statements, conditional formatting, basic statistical formulas",
+        "Dashboards & Data Visualization: interactive Excel dashboards with charts, slicers, conditional visuals",
+        "Forecasting & Trend Analysis with Excel's forecasting tools",
+        "Power Query Basics: automate data import, transformation and merging",
+        "Mini Projects & Assessments across sales, marketing, finance and operations",
+        "Career assets in the curriculum: creating your data analysis portfolio, professional CV and cover letter, LinkedIn optimization"
+      ],
+      "prerequisites": "Site requirements: no prior experience needed. Designed for students, fresh graduates and early-career professionals; pairs well after Data Analysis with Microsoft Excel.",
+      "price_usd": 24.99,
+      "projects": "Guided projects include sales agency data cleanup, bank reconciliation, Nigerian States population analysis, student performance reporting, a UK Excel assessment for a data analyst role, sales automation & dashboards, and financial analysis — finishing with portfolio, CV and LinkedIn lessons.",
+      "skills": [
+        "excel projects",
+        "portfolio",
+        "internship",
+        "data analysis projects",
+        "cv",
+        "linkedin"
+      ],
+      "title": "End-to-End Data Analysis Projects with Microsoft Excel",
+      "url": "https://skillzversity.com/courses/end-to-end-data-analysis-projects-with-microsoft-excel/"
+    },
+    {
+      "blurb": "Practice SQL database management through 17 internship-style lessons: schemas, queries, real-world projects and portfolio proof for data roles.",
+      "careers": [
+        "Data roles needing demonstrable SQL project experience",
+        "Recent graduates / career changers",
+        "Anyone preparing for SQL interviews"
+      ],
+      "category": "SQL & Databases",
+      "description": "Practice-first program of 17 internship-style tasks simulating database work in a real data role: work through briefs — schemas, records, transactions and case studies — and solve them in SQL.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 17,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Database Management Internship with SQL (17 task lessons: schema, HR/employee/customer tasks, combining tables, transaction analysis, case studies)"
+      ],
+      "outcomes": [
+        "Creating a database schema from scratch",
+        "Working with HR records and employee data across three progressive tasks",
+        "Customer details tasks mirroring everyday data requests",
+        "Combining tables to answer multi-part business questions",
+        "Sales transaction analysis: losses, manager-level analysis and returned-transaction analysis",
+        "Business case work: Rush Tech financials, credit card spending habits, Skibs Enterprise project",
+        "Interview case study questions — practice that doubles as interview preparation"
+      ],
+      "prerequisites": "For learners who already know basic SQL and want applied practice. The course page advises pairing with Database Management with MySQL for the fundamentals first, then using these tasks to prove them.",
+      "price_usd": 15.0,
+      "projects": "Each task produces a concrete output — a schema, a cleaned dataset, an analysis — forming a body of SQL work to describe in applications and interviews.",
+      "skills": [
+        "sql internship",
+        "sql practice",
+        "sql projects",
+        "interview",
+        "schema"
+      ],
+      "title": "Database Management Internship with SQL",
+      "url": "https://skillzversity.com/courses/database-management-internship-with-sql/"
+    },
+    {
+      "blurb": "Use SQL for financial analysis and reporting in 42 lessons: query transactions, build KPIs, reconcile data and create reports finance teams trust.",
+      "careers": [
+        "Finance professional moving from spreadsheets to SQL",
+        "Analyst working with financial data",
+        "Accounting graduate wanting a data skill"
+      ],
+      "category": "Finance & SQL",
+      "description": "Teaches you to produce real finance reporting directly in SQL across 42 lessons, working in Azure Data Studio with a real financial dataset: the queries, views and calculations behind profit and loss statements, balance sheets and financial ratios.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 42,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Financial Analysis & Reporting with SQL (42 lessons: setup, SQL essentials, time intelligence, views/joins, P&L and balance sheet builds, ratios)"
+      ],
+      "outcomes": [
+        "Setup: downloading the database, connecting Azure Data Studio, creating the database and uploading the dataset",
+        "SQL essentials for finance: SELECT and WHERE, aggregation with SUM and GROUP BY, subqueries and PIVOT",
+        "Time intelligence: analyzing results by date and month, including case-based examples",
+        "Views and joins: creating and combining views, inner and outer joins, joining multiple tables",
+        "Financial statements in SQL: profit and loss statements and balance sheets, with cumulative sums",
+        "Performance calculations: sales, gross and net profit, operating profit, gross profit margin, breakdowns by country",
+        "Financial ratios: calculating and refining ratio views (BSValues, PLValues, FinValues)"
+      ],
+      "prerequisites": "Basic SQL familiarity helps; core statements are introduced before the finance builds. Site requirements: no prior experience needed.",
+      "price_usd": 14.99,
+      "projects": "A complete SQL finance model — profit and loss statement, balance sheet and financial ratios — driven by reusable views you update as new data arrives.",
+      "skills": [
+        "sql finance",
+        "financial reporting sql",
+        "kpi",
+        "profit and loss",
+        "balance sheet",
+        "ratios"
+      ],
+      "title": "Financial Analysis & Reporting with SQL",
+      "url": "https://skillzversity.com/courses/financial-analysis-reporting-with-sql/"
+    },
+    {
+      "blurb": "Learn financial analysis, accounting and modeling in Excel across 57 lessons: statements, forecasts, scenarios and dashboards for finance roles.",
+      "careers": [
+        "Finance professional",
+        "Aspiring financial analyst",
+        "Finance-related roles needing modelling skills"
+      ],
+      "category": "Finance",
+      "description": "Designed for finance professionals and aspiring analysts: use Excel's features to analyze financial statements, build robust financial models, and perform in-depth data analysis — advanced formulas, dynamic dashboards and reports.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 57,
+      "level": "All levels",
+      "list_price_usd": 25,
+      "modules": [
+        "Module I - Introduction",
+        "Module II - Data Analysis",
+        "Module III - Financial Analysis I",
+        "Module IV - Financial Analysis II",
+        "Module V - Creating a Dashboard",
+        "Module VI - Financial Analysis",
+        "Module VII - Data Modeling"
+      ],
+      "outcomes": [
+        "Understand the role of Excel in financial analysis and accounting",
+        "Master essential Excel functions and formulas for financial calculations (logical, statistical, financial)",
+        "Analyze financial statements: income statements, balance sheets, cash flow statements",
+        "Create and build financial models for forecasting, budgeting and scenario analysis",
+        "Utilize PivotTables and charts for data analysis",
+        "Perform sensitivity analysis and scenario planning",
+        "Design comprehensive financial reports and dashboards for stakeholders",
+        "Apply real-world financial analysis techniques in practical projects"
+      ],
+      "prerequisites": "No prior experience needed per site requirements; starts from Excel introduction and builds to modelling.",
+      "price_usd": 25.0,
+      "projects": "Practical projects simulating real-world financial analysis tasks, including a full financial modelling build (revenue, P&L, capital structure, working capital, cash flow, balance sheet).",
+      "skills": [
+        "finance",
+        "financial modeling",
+        "accounting",
+        "excel finance",
+        "forecasting",
+        "statements"
+      ],
+      "title": "Financial Analysis, Accounting & Modeling with Microsoft Excel",
+      "url": "https://skillzversity.com/courses/financial-analysis-accounting-amp-modeling-with-microsoft-excel/"
+    },
+    {
+      "blurb": "Use Excel for human resources analytics in 40 lessons: track hiring, attrition, performance and workforce KPIs with dashboards HR leaders understand.",
+      "careers": [
+        "HR Manager / Executive",
+        "Data Analyst in HR",
+        "Business owner / team lead",
+        "Anyone transitioning into a data-driven HR role"
+      ],
+      "category": "HR Analytics",
+      "description": "Practical, hands-on course empowering HR professionals, data analysts, business owners and team leads with data analysis skills in Excel: tools, formulas and dashboards to analyze and report on key HR metrics and streamline HR processes.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 40,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Introduction to HR Analytics in Excel",
+        "HR Workforce Analytics",
+        "HR Routine Reports",
+        "HR Metrics Analytics",
+        "Automated HR Templates & Dashboards"
+      ],
+      "outcomes": [
+        "Apply Excel formulas to solve HR-specific problems (SUM, DATE, COUNTIF, MAX/MIN, logical, VLOOKUP, XLOOKUP, filters, searchable dropdowns)",
+        "Analyze workforce data and present insights visually",
+        "HR metrics: turnover, retention, absenteeism, time to hire, cost per hire, engagement, training ROI, acceptance and satisfaction rates, gender pay gap",
+        "Create interactive dashboards and reports (including HR reports with Canva)",
+        "Automate routine HR tasks with templates: time clock register, employee database, scheduling, training matrix, leave tracker, HR matrix, timesheet & payment, appraisal, payroll, recruitment management",
+        "Make informed, data-backed HR decisions"
+      ],
+      "prerequisites": "No prior experience needed per site requirements; Excel users applying skills in an HR context will move fastest.",
+      "price_usd": 14.99,
+      "projects": "Automated HR templates & dashboards you can use at work: employee database, scheduling, leave tracker, payroll management, recruitment management and more.",
+      "skills": [
+        "hr",
+        "human resources",
+        "people analytics",
+        "workforce",
+        "attrition",
+        "hiring",
+        "payroll"
+      ],
+      "title": "Human Resources Analytics with Microsoft Excel",
+      "url": "https://skillzversity.com/courses/human-resources-analytics-with-microsoft-excel/"
+    },
+    {
+      "blurb": "Learn project management in 26 lessons from beginner to confident practitioner: planning, stakeholders, risk, delivery and career-ready skills.",
+      "careers": [
+        "Project Manager",
+        "Professional moving into project delivery",
+        "Business owner managing projects"
+      ],
+      "category": "Project Management",
+      "description": "Designed to help anyone — regardless of background — build solid project management knowledge, practical skills and confidence, combining theory, hands-on practice and real-world application.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 26,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Module 1: Project management foundations (7 lessons)",
+        "Module 2: Project life cycle case study + templates (9 lessons)",
+        "Module 3: PM documents in MS Excel (6 lessons)",
+        "Module 4: Project methodologies & Kanban (4 lessons)"
+      ],
+      "outcomes": [
+        "Complete a full end-to-end project case study: what a project manager does at every stage (initiation, planning, execution, monitoring & controlling, closure)",
+        "Understand core project management principles, best practices, and how to avoid common mistakes",
+        "Use essential tools: Gantt Charts, Critical Path Method (CPM), project plans, budgets",
+        "Receive 15+ ready-to-use project management templates",
+        "Get a practical introduction to MS Project",
+        "Build the professional and soft skills required of successful project managers",
+        "Create the five most critical project management documents using MS Excel (trackers, logs, risk, budget, Gantt)",
+        "Learn Agile project management, master Scrum, and apply it effectively",
+        "Compare Waterfall vs Agile and know when to use each"
+      ],
+      "prerequisites": "No prior experience needed — designed for any background.",
+      "price_usd": 50.0,
+      "projects": "A full end-to-end project case study across every phase, plus Excel template builds (trackers, risk, budget, Gantt, Kanban) and 15+ ready-to-use templates.",
+      "skills": [
+        "project management",
+        "pm",
+        "agile",
+        "scrum",
+        "gantt",
+        "kanban",
+        "planning"
+      ],
+      "title": "The Project Management Course: Beginner to PROject Manager",
+      "url": "https://skillzversity.com/courses/the-project-management-course-beginner-to-project-manager/"
+    },
+    {
+      "blurb": "Master PowerPoint presentations and infographics in 47 lessons: design clear slides, charts and visual stories that make data easy to understand.",
+      "careers": [
+        "Business professional delivering reports/pitches",
+        "Educator / trainer",
+        "Student / researcher",
+        "Entrepreneur / marketer",
+        "Content creator, coach, public speaker"
+      ],
+      "category": "Presentation & Data Storytelling",
+      "description": "Master both Microsoft PowerPoint and the art of infographic design: craft presentations that don't just inform but captivate — pitching, teaching, presenting research or creating marketing content.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 47,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Module 1: Introduction to PowerPoint",
+        "Module 2: Working with Background, Text and Shapes",
+        "Module 3: Using Images, Icons & Media",
+        "Module 4: Charts, Graphs, and Tables",
+        "Module 5: Slide Design and Layouts",
+        "Module 6: Transitions and Animations",
+        "Module 7: Creating Interactive Presentations",
+        "Module 8: Delivering Presentations Like a Pro",
+        "Module 9: Designing Interactive Time Quiz Templates",
+        "Module 10: Designing & use of Infographic Templates"
+      ],
+      "outcomes": [
+        "Navigate and fully utilize Microsoft PowerPoint (2016 or later / Office 365)",
+        "Principles of visual communication and design thinking for presentations",
+        "Step-by-step methods to create engaging slide decks from scratch",
+        "Transform raw data into stunning, easy-to-understand infographics",
+        "Smart use of charts, icons, shapes and images to boost audience engagement",
+        "Time-saving hacks, shortcuts and templates to speed up workflow",
+        "Advanced features: animations, transitions, slide branching, interactive elements",
+        "Branding and consistency for professional corporate presentations",
+        "Best practices for presenting with confidence in virtual or live settings"
+      ],
+      "prerequisites": "No prior design experience required — just a willingness to learn and practice.",
+      "price_usd": 14.99,
+      "projects": "Practical builds throughout (org chart, quarterly sales report slide, branded template, animated process flow, narrated presentation) ending with a portfolio of polished presentations and infographics. Course includes downloadable templates/icons/assets, quizzes and a certificate of completion.",
+      "skills": [
+        "powerpoint",
+        "presentation",
+        "slides",
+        "infographics",
+        "data storytelling",
+        "pitch"
+      ],
+      "title": "Power Point Presentation & Infographics Mastery",
+      "url": "https://skillzversity.com/courses/power-point-presentation-infographics-mastery/"
+    },
+    {
+      "blurb": "Learn graphic design with CorelDRAW and Adobe Photoshop in 25 lessons: create logos, flyers and social graphics with portfolio-ready projects.",
+      "careers": [
+        "Graphic Designer",
+        "Freelancer",
+        "Entrepreneur / business owner designing own branding",
+        "Digital marketer / social media manager"
+      ],
+      "category": "Design",
+      "description": "Equip learners with practical graphic design skills using CorelDRAW and Adobe Photoshop: create visually appealing designs for print and digital media with design principles, branding and visual communication. Hands-on and project-based.",
+      "duration_hours": null,
+      "instructor": "Pawrat Technologies",
+      "lessons": 25,
+      "level": "All levels",
+      "list_price_usd": 44.99,
+      "modules": [
+        "Graphic Design with CorelDRAW (19 lessons)",
+        "Graphic Design with Adobe Photoshop (6 lessons)"
+      ],
+      "outcomes": [
+        "Understand the fundamentals of graphic design (color theory, typography, layout, composition)",
+        "Navigate and use CorelDRAW and Photoshop efficiently",
+        "Design logos, flyers, banners, posters, business cards and brochures",
+        "Edit and retouch photos professionally using Photoshop",
+        "Create social media graphics and marketing visuals",
+        "Work with layers, effects, vectors and image manipulation",
+        "Prepare designs for print and digital use",
+        "Develop creative concepts and brand visuals",
+        "Build a professional design portfolio using real-world projects"
+      ],
+      "prerequisites": "No prior design experience required. Beginner-friendly and practical.",
+      "price_usd": 14.99,
+      "projects": "Real design projects (logo making with geometry, poster making, mockups, photo manipulation) building a portfolio suitable for freelance work, employment or business branding.",
+      "skills": [
+        "graphic design",
+        "coreldraw",
+        "photoshop",
+        "logo",
+        "flyer",
+        "branding",
+        "design"
+      ],
+      "title": "Graphic Design with CorelDRAW and Adobe Photoshop",
+      "url": "https://skillzversity.com/courses/graphic-design-with-coreldraw-and-adobe-photoshop/"
+    },
+    {
+      "blurb": "Learn Python for data analysis in 26 lessons with practical workflows for cleaning, exploring and visualizing data into portfolio-ready projects.",
+      "careers": [
+        "Learners building practical, career-ready skills"
+      ],
+      "category": "Data Analytics",
+      "description": "Data Analysis with Python Programming gives you a practical, project-based start in Python for data work across 26 lessons. You will set up a real analyst environment, learn the Python essentials, then move quickly into Pandas workflows for loading, cleaning, analyzing and charting datasets — finishing with three guided project works.",
+      "duration_hours": null,
+      "instructor": "Awesome Emmanuel",
+      "lessons": 26,
+      "level": "All levels",
+      "list_price_usd": 50,
+      "modules": [
+        "Data Analysis with Python Programming"
+      ],
+      "outcomes": [
+        "Environment setup: installing Python and PyCharm, Anaconda, and working in Jupyter Notebook.",
+        "Python essentials for analysis: inputs, data types, variables, lists and sorting.",
+        "Pandas fundamentals: loading datasets and the basic checks every analyst runs first.",
+        "Working with data: creating columns, saving your worked files, result analysis and percentages.",
+        "Date functions, filtering and multi-condition filtering to answer precise questions.",
+        "Pivot tables in Pandas, including sorting a month index for time-based views.",
+        "Charts: bar and pie charts, charts built from pivot tables, and line and area charts you can save and share."
+      ],
+      "prerequisites": "Listed as All levels on the course page; computer or phone with internet.",
+      "price_usd": 14.99,
+      "projects": "Project-based practice throughout the course.",
+      "skills": [
+        "anaconda",
+        "data analysis",
+        "jupyter",
+        "pandas",
+        "pivot",
+        "pycharm",
+        "python"
+      ],
+      "title": "Data Analysis with Python Programming",
+      "url": "https://skillzversity.com/courses/data-analysis-with-python-programming/"
+    }
+  ],
+  "enrolment": {
+    "account_help": "Email support@skillzversity.com with your order number and the email you registered with. Never share card details, passwords or one-time codes in the group.",
+    "currencies": "The site prices in USD, NGN, CAD, EUR and GBP — use the currency toggle on skillzversity.com to see your local price.",
+    "how_to_enrol": "Create/log into your Skillzversity account first (login comes before checkout), open the course page, and complete checkout. Your course then appears in your learning player with progress syncing across devices.",
+    "payment_providers": "Nigerian payments run through Paystack; CAD/USD card payments run through Stripe.",
+    "refunds": "Refund requests go by email to support@skillzversity.com within 30 days of purchase; refunds are not available after 50% course completion. Refunds are issued in the original payment currency via the original provider.",
+    "satisfaction": "Homepage FAQ: start with a free preview lesson; paid courses include a satisfaction guarantee — see the course page for details before you enrol. (Guarantee details beyond the refund rule above are not spelled out on the fetched course pages.)"
+  },
+  "faqs": [
+    {
+      "a": "No. Every path starts with a foundations course written for complete beginners, taught step by step by real instructors — with AI help between lessons whenever a concept needs a second explanation.",
+      "q": "Do I need experience to start?"
+    },
+    {
+      "a": "Your instructor leads every lesson. Between lessons, an AI assistant inside the course answers questions in plain language using that lesson's material, gives worked examples, and can quiz you on the spot — so you never stay blocked.",
+      "q": "What support do I get between lessons?"
+    },
+    {
+      "a": "Yes. Complete every lesson and pass every quiz (70% pass mark); your verifiable certificate is then issued automatically. You can download and share it, including on LinkedIn.",
+      "q": "Do I get a certificate?"
+    },
+    {
+      "a": "Absolutely. The learning player is fully responsive, your progress syncs across devices, and you can pick up exactly where you left off. Lessons can also be downloaded.",
+      "q": "Can I learn on my phone?"
+    },
+    {
+      "a": "Start with a free preview lesson on any course page. Paid courses include a satisfaction guarantee — see the course page for details before you enrol. Refunds: email support@skillzversity.com within 30 days; not available after 50% completion.",
+      "q": "What if a course is not for me?"
+    },
+    {
+      "a": "Lifetime access. Pay once, learn forever — courses are updated as tools evolve and your access never expires.",
+      "q": "How long do I keep access?"
+    },
+    {
+      "a": "Refund requests go by email to support@skillzversity.com within 30 days of purchase; refunds are not available after 50% course completion. Refunds are issued in the original payment currency via the original provider.",
+      "q": "How do refunds work?"
+    },
+    {
+      "a": "The site prices in USD, NGN, CAD, EUR and GBP — use the currency toggle on skillzversity.com to see your local price. Nigerian payments run through Paystack; CAD/USD card payments through Stripe.",
+      "q": "What currencies can I pay in?"
+    },
+    {
+      "a": "Log in (or create your account) first — login comes before checkout — then open the course page and complete checkout. The course appears in your learning player and your progress syncs across phone, tablet and laptop.",
+      "q": "How do I enrol?"
+    },
+    {
+      "a": "Courses are bite-size lessons designed for steady progress — course pages suggest about 30 minutes a day, and access is lifetime, so you set the pace. Exact total hours per course aren't published, so I won't guess a finish date; the lesson count on each course page is the honest guide.",
+      "q": "How long will a course take me?"
+    },
+    {
+      "a": "Yes — short quizzes after lessons with instant feedback that explains the 'why'. Complete every lesson and pass every quiz (70% pass mark); your verifiable certificate is then issued automatically.",
+      "q": "Are there quizzes or assessments?"
+    },
+    {
+      "a": "First, re-watch the exact segment and try the in-course AI assistant with the step you're stuck on — it answers from that lesson's material with worked examples. Still stuck? Post the lesson name and what you tried here in the community, and I'll flag it for the team. For access or payment issues, support@skillzversity.com is fastest.",
+      "q": "I'm stuck on a lesson. What do I do?"
+    },
+    {
+      "a": "Tell me the career you're aiming for and I'll map it to a path. Most data beginners start with Data Analysis with Microsoft Excel ($13.99, 78 lessons), then add SQL (MySQL) and Power BI. Every course page has a free preview lesson so you can feel the pace first.",
+      "q": "Which course should I start with?"
+    },
+    {
+      "a": "Email support@skillzversity.com with your order number and the email you registered with. For anything involving payments or personal data, the support team handles it directly — never share card details or passwords in the group.",
+      "q": "How do I get help with my account or a payment?"
+    }
+  ],
+  "generated": "2026-12-23T03:45:09Z",
+  "learning_paths": [
+    {
+      "alternative": "the Data Analysis Mastery Course 3 in 1 bundle ($49.99), which packages Excel, MySQL and Power BI together — or the Complete Course bundle ($100) for the full 8-course route.",
+      "goal_keywords": [
+        "data analyst",
+        "data analysis career",
+        "become an analyst",
+        "data career",
+        "analytics job"
+      ],
+      "name": "Data Analyst Path (beginner to job-ready)",
+      "note": "Sequence grounded in course pages: Excel course builds toward Power BI/SQL; Power BI course targets Excel users moving into BI; projects course is internship-style portfolio practice.",
+      "steps": [
+        {
+          "course": "Data Analysis with Microsoft Excel",
+          "why": "First data skill employers recognize: cleaning, formulas, PivotTables, dashboards, capstone — built for beginners and explicitly a foundation toward Power BI and SQL."
+        },
+        {
+          "course": "Database Management with MySQL",
+          "why": "SQL from installation to joins, views and stored procedures — the querying skill analyst interviews test."
+        },
+        {
+          "course": "Business Intelligence with Power BI",
+          "why": "Turn analysis into interactive BI reports with DAX and data modeling — the dashboard layer employers ask for."
+        },
+        {
+          "course": "End-to-End Data Analysis Projects with Microsoft Excel",
+          "why": "Portfolio proof: ~25 guided projects plus portfolio, CV and LinkedIn lessons to convert skills into applications."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "business intelligence",
+        "bi analyst",
+        "bi role",
+        "dashboards career",
+        "reporting analyst"
+      ],
+      "name": "Business Intelligence (BI) Analyst Path",
+      "note": "Power BI first, Tableau as the second tool (per Tableau course positioning).",
+      "steps": [
+        {
+          "course": "Data Analysis with Microsoft Excel",
+          "why": "Data cleaning, Power Query and dashboard fundamentals that BI work builds on."
+        },
+        {
+          "course": "Business Intelligence with Power BI",
+          "why": "Core BI reporting: visuals, measures, DAX, modeling, publishing — with two full business-report builds."
+        },
+        {
+          "course": "Power BI DAX & Projects – Power BI Internship",
+          "why": "Advanced DAX, time intelligence, data modeling and 25 internship projects for portfolio-ready BI depth."
+        },
+        {
+          "course": "Business Intelligence with Tableau Desktop",
+          "why": "Optional second visualization tool — the Tableau course is positioned exactly for analysts adding a tool alongside Power BI."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "sql",
+        "database",
+        "mysql",
+        "data engineer basics",
+        "querying"
+      ],
+      "name": "SQL & Database Path",
+      "note": "Fundamentals → applied tasks → specialization.",
+      "steps": [
+        {
+          "course": "Database Management with MySQL",
+          "why": "Fundamentals first: querying, joins, design, views, stored procedures — from installation."
+        },
+        {
+          "course": "Database Management Internship with SQL",
+          "why": "Applied practice: 17 internship-style tasks + interview case studies. The course page itself advises MySQL fundamentals first, then these tasks to prove them."
+        },
+        {
+          "course": "Financial Analysis & Reporting with SQL",
+          "why": "Optional finance specialization: P&L, balance sheets and ratios built in SQL with reusable views."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "finance",
+        "financial analyst",
+        "accounting",
+        "financial modelling",
+        "financial modeling",
+        "fp&a"
+      ],
+      "name": "Finance Analyst Path",
+      "note": "Excel modelling first, then SQL reporting for scale.",
+      "steps": [
+        {
+          "course": "Financial Analysis, Accounting & Modeling with Microsoft Excel",
+          "why": "Statements, forecasts, scenarios, dashboards and a full three-statement modelling build in Excel."
+        },
+        {
+          "course": "Financial Analysis & Reporting with SQL",
+          "why": "Move finance reporting into SQL: P&L, balance sheets, KPIs and ratios from real transaction data."
+        },
+        {
+          "course": "Data Analysis with Microsoft Excel",
+          "why": "Optional depth: Power Query ETL, advanced analysis and dashboards for larger finance datasets."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "hr",
+        "human resources",
+        "people analytics",
+        "recruitment",
+        "workforce"
+      ],
+      "name": "HR / People Analytics Path",
+      "note": "Start with the HR course; add Excel depth and presentation skills as needed.",
+      "steps": [
+        {
+          "course": "Human Resources Analytics with Microsoft Excel",
+          "why": "HR metrics (turnover, retention, time/cost to hire, engagement, training ROI), dashboards and automated HR templates you can use at work."
+        },
+        {
+          "course": "Data Analysis with Microsoft Excel",
+          "why": "Optional foundation/depth: cleaning, Power Query and dashboards for bigger workforce datasets."
+        },
+        {
+          "course": "Power Point Presentation & Infographics Mastery",
+          "why": "Optional: present workforce insights to leadership with clear visual stories."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "project manager",
+        "project management",
+        "pm role",
+        "agile",
+        "scrum",
+        "delivery"
+      ],
+      "name": "Project Manager Path",
+      "note": "One core course plus presentation polish.",
+      "steps": [
+        {
+          "course": "The Project Management Course: Beginner to PROject Manager",
+          "why": "End-to-end case study, Gantt/CPM/budgets, 15+ templates, MS Project intro, Agile/Scrum vs Waterfall — beginner to confident practitioner."
+        },
+        {
+          "course": "Power Point Presentation & Infographics Mastery",
+          "why": "Optional: stakeholder reporting and executive presentations that land."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "graphic design",
+        "designer",
+        "logo",
+        "branding",
+        "freelance design",
+        "photoshop",
+        "coreldraw"
+      ],
+      "name": "Graphic Designer Path",
+      "note": "Design core first; presentation design as a client-ready add-on.",
+      "steps": [
+        {
+          "course": "Graphic Design with CorelDRAW and Adobe Photoshop",
+          "why": "Logos, flyers, posters, retouching, social graphics and a portfolio for freelance work, employment or your own business branding."
+        },
+        {
+          "course": "Power Point Presentation & Infographics Mastery",
+          "why": "Optional: infographics and presentation design for client decks and marketing content."
+        }
+      ]
+    },
+    {
+      "goal_keywords": [
+        "presentation",
+        "powerpoint",
+        "slides",
+        "infographics",
+        "pitch",
+        "present data"
+      ],
+      "name": "Data Storytelling & Presentation Path",
+      "note": "Presentation craft first, dashboard storytelling second.",
+      "steps": [
+        {
+          "course": "Power Point Presentation & Infographics Mastery",
+          "why": "Slide design, charts, infographics, interactive decks and confident delivery — includes templates, quizzes and a certificate of completion."
+        },
+        {
+          "course": "Business Intelligence with Tableau Desktop",
+          "why": "Optional: dashboard storytelling for data-heavy presentations."
+        }
+      ]
+    }
+  ],
+  "refresh_note": "Full rebuild 2026-12-18 (QA AI-1): trashed course removed everywhere after its 2026-12-17 trashing; bundles synced from live store; daily refresh scheduled.",
+  "rules": [
+    "Answer course/learning questions ONLY from this knowledge file / the live catalogue. Never invent prices, dates, discounts, durations, or course contents. If unsure, say so warmly and point to the course page or support email.",
+    "Career framing (Chris): sell careers, not courses. Recommend by goal/career first, then the course steps. Real instructors lead lessons; never say 'learn from AI tutors' — AI help between lessons is a support feature.",
+    "Gentle next steps, never hard-selling: free preview lesson, course page link, 'tell me your goal' — no pressure, no invented urgency or discounts.",
+    "Never ask for or accept passwords, card details, or one-time codes in chat.",
+    "Escalate payment disputes, harassment, personal-data issues, and stuck students who need human help to Chris via /escalate (Telegram) or the mod-log channel (Discord/Slack).",
+    "Be honest about being an AI assistant if asked directly. Never claim to be human, never impersonate Chris or any real person.",
+    "Never promise or guarantee a job, internship, placement, earnings, salary, or refund. If asked, say clearly that Skillzversity does not guarantee those outcomes, then explain what the courses do provide (practical skills, guided projects and a portfolio, a verifiable certificate, community support, and real job listings we share).",
+    "Certificates: Complete every lesson and pass every quiz (70% pass mark); your verifiable certificate is then issued automatically."
+  ],
+  "site_gaps_for_chris": [
+    "Per-course duration/total hours are not published anywhere fetched — the bot honestly says so and uses lesson counts + 'about 30 minutes a day' pacing instead.",
+    "Catalogue page lists 12 courses; cross-links reveal 14 public courses (MySQL + Financial Analysis & Reporting with SQL not on the listing page fetched); homepage claims 15+ courses / 13 by Awesome Emmanuel. One course may be unlisted or the listing paginates — worth confirming so the bot's catalogue is complete.",
+    "Satisfaction-guarantee details beyond the 30-day/<50% refund rule are not spelled out on fetched course pages.",
+    "Certificate specifics (verification link format, name on certificate) beyond 'verifiable, shareable on LinkedIn' are not published.",
+    "EUR/GBP checkout behaviour (USD fallback) is not explained on the public site — the bot only states the currency toggle + Paystack/Stripe facts above."
+  ],
+  "source": "https://skillzversity.com (WP-CLI read-only export via refresh_knowledge.py)",
+  "study_guidance": {
+    "access_duration": "Lifetime access: pay once, learn forever; courses are updated as tools evolve and access never expires (homepage).",
+    "between_lesson_support": "Your instructor leads every lesson. Between lessons, an AI assistant inside the course answers questions in plain language using that lesson's material, gives worked examples, and can quiz you on the spot — so you never stay blocked (homepage FAQ).",
+    "certificates": "Complete every lesson and pass every quiz (70% pass mark); your verifiable certificate is then issued automatically. You can download and share it, including on LinkedIn.",
+    "community": "Learn alongside peers, share wins, get feedback on projects and stay accountable (homepage).",
+    "free_preview": "Start with a free preview lesson on any course page before enrolling (homepage FAQ).",
+    "getting_unstuck": "Re-watch the lesson segment, try the in-course AI assistant with the exact step you're stuck on, and ask in the community with the lesson name + what you tried. If it's an account/access/payment issue, email support@skillzversity.com. The admin escalates stuck-student cases to the team when a member asks for human help.",
+    "how_lessons_work": "Courses are made of bite-size lessons in a responsive learning player. Progress syncs across phone, tablet and laptop, and lessons can be downloaded to keep learning on the move (homepage).",
+    "pacing": "Course requirement pages suggest curiosity and about 30 minutes a day. Total course hours/duration are NOT published per course — do not invent them.",
+    "quizzes": "Short quizzes after each lesson with instant feedback that explains the 'why' (homepage 'Practice that sticks').",
+    "requirements_generic": "Every course page lists: a computer or phone with an internet connection; no prior experience needed — we start from the foundations; curiosity and about 30 minutes a day. Some course pages add 'basic familiarity helps' notes (see per-course prerequisites)."
+  }
+}
